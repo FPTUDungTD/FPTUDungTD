@@ -13,7 +13,7 @@ Tech Stack
 
 Featured Project
 - FEC — FPTU English Club Platform: https://github.com/FPTUDungTD/fec-project
-  Full-stack club management & English learning platform built with Next.js 16, TypeScript, Java 17 Spring Boot, PostgreSQL, and Redis. (Live demo: https://fec-project.vercel.app)
+  Full-stack club management & English learning platform built with Next.js 16, TypeScript, Java 17 Spring Boot, PostgreSQL, and Redis. (Live demo: https://fec-project-v3do.vercel.app/)
 
 Connect with me
 - Facebook: https://www.facebook.com/taducdung2006/
